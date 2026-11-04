@@ -16,7 +16,7 @@ Flowcharts favouriteColour
     ALGORITHM favouriteColour()
 
     START
-    PRINT "What is your favorite colour?"
+    PRINT "What is your favourite colour?"
     INPUT colour
     PRINT colour + " is lovely!"
     END
@@ -42,7 +42,7 @@ Flowcharts favouriteColour
                 .. code-block:: pseudocode
 
                     START
-                        PRINT "What is your favorite colour?"
+                        PRINT "What is your favourite colour?"
                         INPUT colour
                         PRINT colour + " is lovely!"
                     END

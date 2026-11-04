@@ -2,7 +2,7 @@
 Flowcharts Jumper or not
 =================================================
 
-| Selection provide alternatives or branches in the code.
+| Selection provides alternatives or branches in the code.
 | In the pseudocode below, the temperature determines whether a jumper will be worn or not.
 
 

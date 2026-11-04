@@ -54,7 +54,7 @@
         <mxCell id="cqy1hd8C4kdh8J-SpAQt-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="aPSi-FM5AnQK4OR6jNuY-17" target="aPSi-FM5AnQK4OR6jNuY-3" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="aPSi-FM5AnQK4OR6jNuY-17" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;Print&lt;/span&gt;&lt;br style=&quot;font-size: 20px;&quot;&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&quot;RIght triangle&quot;&lt;/span&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;align=center;verticalAlign=middle;arcSize=12;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#dae8fc;" parent="1" vertex="1">
+        <mxCell id="aPSi-FM5AnQK4OR6jNuY-17" value="&lt;span style=&quot;font-size: 20px;&quot;&gt;Print&lt;/span&gt;&lt;br style=&quot;font-size: 20px;&quot;&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;&quot;Right triangle&quot;&lt;/span&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;strokeColor=#6c8ebf;strokeWidth=2;align=center;verticalAlign=middle;arcSize=12;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#dae8fc;" parent="1" vertex="1">
           <mxGeometry x="655.75" y="509" width="190" height="87" as="geometry" />
         </mxCell>
         <mxCell id="2ASTMQmRBNZzQiGFS9Vh-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="2ASTMQmRBNZzQiGFS9Vh-1" target="aPSi-FM5AnQK4OR6jNuY-17" edge="1">

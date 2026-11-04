@@ -19,7 +19,7 @@ Flowcharts Classify Triangles by Sides
      - True if at least one condition is true
    * - NOT
      - Logical NOT
-     - Reverses the truth value (true → false)
+     - Reverses the truth value (true → false, false → true)
 
 ----
 
@@ -29,7 +29,7 @@ Flowcharts Classify Triangles by Sides
     :scale: 60 %
     :align: center
 
-| The pseudocode below checks to see if a triangles has all sides equal, or just 2 sides equal, or none equal, and classifies it accordingly.
+| The pseudocode below checks to see if a triangle has all sides equal, or just 2 sides equal, or none equal, and classifies it accordingly.
 
 .. code-block:: pseudocode
 
@@ -52,7 +52,7 @@ Flowcharts Classify Triangles by Sides
 .. admonition:: Tasks
 
     #. In the pseudocode, in the IF statement above, which logical operator is used to see if all 3 sides are of equal length?
-    #. In the pseudocode, in the ELSEIF statement above, what is the most number of sides that can be equal?
+    #. In the pseudocode, in the ELSEIF statement above, what is the greatest number of sides that can be equal?
 
 
     .. dropdown::
@@ -66,15 +66,15 @@ Flowcharts Classify Triangles by Sides
 
                 In the pseudocode, in the IF statement above, which logical operator is used to see if all 3 sides are of equal length?
 
-                '' code-block:: none
+                .. code-block:: none
 
                     AND
 
             .. tab-item:: Q2
 
-                In the pseudocode, in the ELSEIF statement above, what is the most number of sides that can be equal?
+                In the pseudocode, in the ELSEIF statement above, what is the greatest number of sides that can be equal?
 
-                '' code-block:: none
+                .. code-block:: none
 
                     2 sides, since 3 sides has been covered in the IF statement and decided to be false.
 

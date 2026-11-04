@@ -115,8 +115,8 @@ If - elif - elif - else
         print(x)
     elif x == 0:
         print("blastoff!")
-    elif x == 0:
-        print("blastoff!")
+    elif y == 0:
+        print("y is zero")
     else:
         x = 10
 

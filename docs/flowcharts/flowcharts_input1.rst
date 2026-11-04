@@ -43,9 +43,9 @@ Flowcharts askName
 
                 What shape is used to start and end the flowchart?
 
-                .. code-block:: pseudocode
+                .. code-block:: none
 
-                    A capsule.
+                    A terminator (a rounded rectangle, or capsule).
 
             .. tab-item:: Q2
 
@@ -81,5 +81,5 @@ Flowcharts askName
 
                 .. code-block::  none
 
-                    They are linked by arrows.
+                    They are indented (moved in with a TAB).
 

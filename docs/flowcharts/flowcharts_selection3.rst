@@ -13,9 +13,9 @@ Flowcharts Study or not
    * - =
      - Equal to
      - If score = 100, print "Perfect!"
-   * - !=
+   * - != (or ≠)
      - Not equal to
-     - If color != "red", change to "blue".
+     - If colour != "red", change to "blue".
    * - >
      - Greater than
      - If speed > 60, show "Slow down!"
@@ -30,11 +30,11 @@ Flowcharts Study or not
      - If hours <= 8, allow break.
 
 
-| The pseudocode below checks to see whether a it is time to study for an exam or not.
+| The pseudocode below checks to see whether it is time to study for an exam or not.
 
 .. code-block:: pseudocode
 
-    ALGORITHM studyOrNot ()
+    ALGORITHM studyOrNot()
 
     BEGIN
         INPUT examSoon
@@ -67,7 +67,7 @@ Flowcharts Study or not
 
             .. tab-item:: Q1
 
-               In the pseudocode above what is the comparison operator that is used to test equality?
+                In the pseudocode above what is the comparison operator that is used to test equality?
 
                 .. code-block:: pseudocode
 

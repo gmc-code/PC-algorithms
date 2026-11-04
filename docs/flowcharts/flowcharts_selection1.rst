@@ -23,7 +23,7 @@ Flowcharts Positive Numbers
 
 
 | The new shape in the flowchart (number > 0?), is for a decision, which tests a condition and answers True (Yes) or False (No).
-| These decisions are written on each branch line.
+| The answers, Yes or No, are written on each branch line.
 
 .. image:: drawio_files/selection/positive_or_not.png
     :scale: 60 %
@@ -64,7 +64,7 @@ Flowcharts Positive Numbers
 
             .. tab-item:: Q3
 
-                 In the pseudocode above, what keyword starts the code for the NO branch of the flowchart?
+                In the pseudocode above, what keyword starts the code for the NO branch of the flowchart?
 
                 .. code-block:: pseudocode
 

@@ -11,7 +11,7 @@ The basic components of a flowchart are:
 - **Data input** for user input
 - **Output of results** for output
 - **Processes** for assignments, calculations
-- **Selection diamonds** for a decision that determine the next path in the workflow
+- **Selection diamonds** for a decision that determines the next path in the workflow
 - **Lines with Arrows** for indicating the order in which steps are carried out, especially for loops.
 
 .. image:: drawio_files/general/general_shapes.png

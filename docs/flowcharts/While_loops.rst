@@ -19,7 +19,7 @@ Events as conditions
 | The condition must be True for the loop to run.
 | If the condition is False, the loop is exited.
 
-| In the code below, the code within the while loop runs only while the x is greater than 10.
+| In the code below, the code within the while loop runs only while x is greater than 0.
 
 .. code-block:: python
 
@@ -71,7 +71,7 @@ Counting down
 ----------------------------------------
 
 | In the code below, ``i`` starts off at 5 and is decreased by 1 in the while loop line: ``i -= 1``.
-| ``i -+= 1`` is the same as ``i = i - 1``
+| ``i -= 1`` is the same as ``i = i - 1``
 | The test uses a ``>`` sign when counting down.
 | The loop below stops when ``i`` is no longer greater than 1, i.e. when it is 1.
 

@@ -18,7 +18,7 @@ Flowcharts Area of a rectangle
     END
 
 
-| The new shape in the flowchart (Compute A = l x w), is for a process, such as calculating the value of a variable using a formula and storing it for later use.
+| The new shape in the flowchart (Calculate A = l x w), is for a process, such as calculating the value of a variable using a formula and storing it for later use.
 
 
 .. image:: drawio_files/process/area_rectangle.png
@@ -60,7 +60,7 @@ Flowcharts Area of a rectangle
 
             .. tab-item:: Q3
 
-                 In the pseudocode above, what symbol is used for assignment?
+                In the pseudocode above, what symbol is used for assignment?
 
                 .. code-block:: pseudocode
 

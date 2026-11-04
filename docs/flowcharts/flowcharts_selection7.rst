@@ -18,7 +18,7 @@ Flowcharts Classify Triangles by Angles
             PRINT "Acute triangle."
         ELSEIF angleA = 90 OR angleB = 90 OR angleC = 90 THEN
             PRINT "Right triangle."
-        ELSEIF angleA > 90 OR angleB > 90 OR angleC > 90 THEN
+        ELSE
             PRINT "Obtuse triangle."
         ENDIF
     END
@@ -29,7 +29,7 @@ Flowcharts Classify Triangles by Angles
 
 .. admonition:: Tasks
 
-    #. In the pseudocode, why has ``ELSEIF angleA > 90 OR angleB > 90 OR angleC > 90 THEN`` been replaced with just ``ELSE``?
+    #. In the pseudocode, why is just ``ELSE`` used for the last branch, instead of ``ELSEIF angleA > 90 OR angleB > 90 OR angleC > 90 THEN``?
     #. In the flowchart, fill in the missing text.
 
         .. image:: drawio_files/selection/triangles_by_angles_st.png
@@ -46,7 +46,7 @@ Flowcharts Classify Triangles by Angles
 
             .. tab-item:: Q1
 
-                In the pseudocode, why has ``ELSEIF angleA > 90 OR angleB > 90 OR angleC > 90 THEN`` been replaced with just ``ELSE``?
+                In the pseudocode, why is just ``ELSE`` used for the last branch, instead of ``ELSEIF angleA > 90 OR angleB > 90 OR angleC > 90 THEN``?
 
                 .. code-block:: none
 
