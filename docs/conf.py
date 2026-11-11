@@ -12,6 +12,9 @@ sys.path.insert(0, os.path.abspath(os.path.dirname(__file__)))
 package_path = os.path.abspath('../..')
 os.environ['PYTHONPATH'] = ':'.join((package_path, os.environ.get('PYTHONPATH', '')))
 
+# Ensure custom extension path is available
+sys.path.append(os.path.abspath("./_ext"))
+
 
 from pseudocode_lexer import PseudocodeLexer
 lexers['pseudocode'] = PseudocodeLexer()
@@ -36,6 +39,7 @@ extensions = [
     'sphinx.ext.autodoc',
     'sphinx_togglebutton',
     'sphinx_design',
+    "flowchart.flowchart",  # custom directive
 ]
 
 # Add any paths that contain templates here, relative to this directory.
@@ -296,8 +300,5 @@ latex_toplevel_sectioning = 'chapter'
 
 # for manual can use report
 latex_documents = [
-    (master_doc, 'PC-algorithms.tex', 'PC-algorithms',
-    'GMC', 'manual'),
+    (master_doc, 'PC-algorithms.tex', 'PC-algorithms', 'GMC', 'manual'),
 ]
-
-

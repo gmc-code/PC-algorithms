@@ -51,6 +51,7 @@ PC-algorithms
     flowcharts/Selection.rst
     flowcharts/While_loops.rst
     flowcharts/While_True_loops.rst
+    flowcharts/flowchart_directive.rst
 
 
 
