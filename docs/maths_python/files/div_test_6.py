@@ -27,13 +27,13 @@ def sum_digits(num):
 
 def repeated_sum_digits(num):
     sum_of_digits = sum_digits(num)
-    while sum_of_digits > 10:
+    while sum_of_digits >= 10:
         sum_of_digits = sum_digits(sum_of_digits)
     return sum_of_digits
 
 
 def is_div_by_6(num):
-    if is_div_by_2(num) and is_div_by_2(num):
+    if is_div_by_2(num) and is_div_by_3(num):
         return True
     else:
         return False

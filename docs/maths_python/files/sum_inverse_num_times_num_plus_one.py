@@ -3,7 +3,7 @@
 
 
 def inverse_product_sum(n):
-    sum = 1
+    sum = 0
     for num in range(1, n  + 1):
         sum += 1/(num * (num+1))
     return sum

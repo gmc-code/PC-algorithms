@@ -94,7 +94,7 @@ Divisibility by 3
     BEGIN
         num ← RANDOM INTEGER BETWEEN 12 AND 300
         result ← DIV_BY_3(num)
-        PRINT num, result)
+        PRINT num, result
     END
 
 
@@ -133,7 +133,7 @@ Divisibility by 5
     BEGIN
         num ← RANDOM INTEGER BETWEEN 10 AND 300
         result ← DIV_BY_5(num)
-        PRINT num, result)
+        PRINT num, result
     END
 
 
@@ -162,7 +162,7 @@ Divisibility by 7
     FUNCTION DIV_BY_7(num)
         diff ← REPEATED_DIFF_FROM_DBL_LAST(num)
 
-        IF diff IN [0, 7, -7] THEN
+        IF diff IN [0, 7] THEN
             RETURN TRUE
         ELSE
             RETURN FALSE
@@ -178,10 +178,10 @@ Divisibility by 7
 
 
     FUNCTION REPEATED_DIFF_FROM_DBL_LAST(num)
-        diff ← DIFF_FROM_DBL_LAST(num)
+        diff ← num
 
-        WHILE diff > 10
-            diff ← DIFF_FROM_DBL_LAST(diff)
+        WHILE diff ≥ 10
+            diff ← ABS(DIFF_FROM_DBL_LAST(diff))
         ENDWHILE
 
         RETURN diff
@@ -191,7 +191,7 @@ Divisibility by 7
     BEGIN
         num ← RANDOM INTEGER BETWEEN 12 AND 300
         result ← DIV_BY_7(num)
-        PRINT num, result)
+        PRINT num, result
     END
 
 

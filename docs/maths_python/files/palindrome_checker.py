@@ -17,9 +17,9 @@ def is_palindrome(string):
 
 
 word_to_check = "racecar"
-print(f"{word_to_check} is a plaindrome:", is_palindrome(word_to_check))
-# racecar is a plaindrome True
+print(f"{word_to_check} is a palindrome:", is_palindrome(word_to_check))
+# racecar is a palindrome True
 word_to_check = "racecars"
-print(f"{word_to_check} is a plaindrome:", is_palindrome(word_to_check))
-# racecars is a plaindrome False
+print(f"{word_to_check} is a palindrome:", is_palindrome(word_to_check))
+# racecars is a palindrome False
 

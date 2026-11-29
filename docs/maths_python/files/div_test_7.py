@@ -10,7 +10,7 @@ import random
 
 def div_by_7(num):
     diff = repeated_diff_from_dbl_last(num)
-    if diff in [0, 7, -7]:
+    if diff in [0, 7]:
         return True
     else:
         return False
@@ -23,9 +23,9 @@ def diff_from_dbl_last(num):
 
 
 def repeated_diff_from_dbl_last(num):
-    diff = diff_from_dbl_last(num)
-    while diff > 10:
-        diff = diff_from_dbl_last(diff)
+    diff = num
+    while diff >= 10:
+        diff = abs(diff_from_dbl_last(diff))
     return diff
 
 

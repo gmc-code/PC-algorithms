@@ -11,7 +11,7 @@ print("Mean:", mymean)
 # 14.0
 
 mymean = mean(mylist)
-print("Mean usings statistics module:", mymean)
+print("Mean using statistics module:", mymean)
 # 14
 
 ##########################################
@@ -33,13 +33,13 @@ print("Median:", mymedian)
 # 13.5
 
 mymedian = median(mylist)
-print("Median usings statistics module:", mymedian)
+print("Median using statistics module:", mymedian)
 # 13.5
 
 ##########################################
 
 mymode = multimode(mylist)
-print("Mode usings statistics module:",mymode)
+print("Mode using statistics module:",mymode)
 # [12]
 
 # Count the occurrences of each number

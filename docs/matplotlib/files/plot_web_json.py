@@ -78,9 +78,9 @@ def plot_weather_temperatures(title, url):
 
 def plot_melb_temp_7day():
     url = "https://api.open-meteo.com/v1/forecast?latitude=-37.81&longitude=144.96&daily=temperature_2m_max,temperature_2m_min&timezone=Australia%2FSydney"
-    title = "Melb Temp forecast Jul 2023"
+    today = datetime.now()
+    title = f"Melb Temp forecast {today.day} {today:%b %Y}"
     plot_weather_temperatures(title, url)
-
 
 if __name__ == '__main__':
     plot_melb_temp_7day()

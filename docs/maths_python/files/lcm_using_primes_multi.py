@@ -38,8 +38,8 @@ def union_of_highest_powers(nums):
     """
     # Create an empty list to store the result
     result = []
-    # If there are no numbers or only one number, return 1
-    if len(nums) == 0 or len(nums) == 1:
+    # If there are no numbers, return 1
+    if len(nums) == 0:
         return [1]
     # Create an empty dictionary to store the frequency of each factor in all numbers
     freq2 = {}

@@ -9,7 +9,7 @@ Matplotlib plot json
 Temperature forecast
 ------------------------------------
 
-.. image:: images/Melb_Temp_forecast_Jul_2023.png
+.. image:: images/Melb_Temp_forecast_29_Nov_2026.png
     :width: 600
     :align: center
 
@@ -18,7 +18,7 @@ Temperature forecast
 Python code
 -------------
 
-    
+
 | The python code is below.
 | The code is commented to indicate what each part is doing.
 

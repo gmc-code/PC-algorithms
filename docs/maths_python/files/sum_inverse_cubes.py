@@ -1,5 +1,4 @@
-"""calculate sum of squares
-2 5; 3 14; 4 30; 5 55; 6 91; 7 140; 8 204; 9 285; 10 385;
+"""calculate sum of inverse cubes (approaches Apery's constant, 1.2020569...)
 """
 
 def sum_inverse_cubes(n):
@@ -9,7 +8,7 @@ def sum_inverse_cubes(n):
     return sum
 
 
-for x in [10, 100, 1000, 1000, 10000]:
+for x in [10, 100, 1000, 10000, 100000]:
     print(x, f'{sum_inverse_cubes(x):6f}', end="; ")
 
     

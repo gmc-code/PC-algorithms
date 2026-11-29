@@ -38,7 +38,7 @@ Mean
 
     my_list = [17, 13, 14, 16, 12, 12]
     my_mean = mean(my_list)
-    print("Mean usings statistics module:", my_mean)
+    print("Mean using statistics module:", my_mean)
     # 14
 
 | Here's a pseudocode representation of the above Python code:
@@ -141,7 +141,7 @@ Median
 
     my_list = [17, 13, 14, 16, 12, 12]
     my_median = median(my_list)
-    print("Median usings statistics module:", my_median)
+    print("Median using statistics module:", my_median)
     # 13.5
 
 | The mean above is 13.5.
