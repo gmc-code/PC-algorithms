@@ -3,15 +3,14 @@ from fractions import Fraction
 def generate_rational_sequence(denom, start, end, step):
     sequence = []
     for i in range(start, end, step):
-        # Create a Fraction object for each number in the sequence
-        rational_number = Fraction(i, denom)
-        mixed_fraction = rational_number.limit_denominator(1)
-        sequence.append(rational_number)
-        sequence.append(mixed_fraction)
+        sequence.append(Fraction(i, denom))
     return sequence
 
-# Generate a sequence of rational numbers from 1 to 10 with a step of 1
 sequence = generate_rational_sequence(3, 1, 11, 1)
 print("Generated sequence:", [str(num) for num in sequence])
 
-
+# Find the gap between the integers in the sequence
+positions = [n for n, num in enumerate(sequence, start=1) if num.denominator == 1]
+gap = positions[1] - positions[0]
+ordinals = {2: "second", 3: "third", 4: "fourth", 5: "fifth"}
+print(f"The pattern is: Every {ordinals.get(gap, str(gap) + 'th')} number is an integer.")
