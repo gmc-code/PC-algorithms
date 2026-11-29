@@ -34,28 +34,26 @@ Grades
 
 | Pseudocode:
 
-input score
-if score >=93 then
-    print "A+"
-elif score >=85 then
-    print "A"
-elif score >=80 then
-    print "B+"
-elif score >=75 then
-    print "B"
-elif score >=68 then
-    print "C+"
-elif score >=60 then
-    print "C"
-elif score >=55 then
-    print "D+"
-elif score >=50 then
-    print "D"
-elif score >=40 then
-    print "NP"
-else: 
-    print "UG"
+.. code-block:: pseudocode
 
-----
-
-
+    input score
+    if score >=93 then
+        print "A+"
+    elif score >=85 then
+        print "A"
+    elif score >=80 then
+        print "B+"
+    elif score >=75 then
+        print "B"
+    elif score >=68 then
+        print "C+"
+    elif score >=60 then
+        print "C"
+    elif score >=55 then
+        print "D+"
+    elif score >=50 then
+        print "D"
+    elif score >=40 then
+        print "NP"
+    else
+        print "UG"

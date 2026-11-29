@@ -144,7 +144,7 @@ Arithmetic Operators
 ----
 
 Relational and Logical Operators
--------------------------------
+--------------------------------
 
 .. list-table::
    :header-rows: 1

@@ -53,8 +53,7 @@ Divisibility by 3
 -------------------
 
 | A number is divisible by 3 if the sum of the digits in the number is divisible by 3.
-| For example: 162 is divisible by 3 since the sum of the digits is 9 (1 + 6 + 2 = 9) and 9 is divisible
-by 3.
+| For example: 162 is divisible by 3 since the sum of the digits is 9 (1 + 6 + 2 = 9) and 9 is divisible by 3.
 | The code below sums the digits of the number via **sum_digits**, and repeats summing the digits via **repeated_sum_digits** until there is just one digit, then, in **div_by_3**, checks if that sum is 3, 6, or 9.
 
 | The pseudocode for the algorithm is as follows:

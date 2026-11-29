@@ -223,3 +223,40 @@ View only
         Multiply by 3
         PRINT all the digits but 1
     END
+
+----
+
+Draw it yourself
+----------------------------------------
+
+| ``:mode: draw`` gives students a drawing area and a palette of shapes.
+| The pseudocode is the answer. It stays hidden until the flowchart is correct.
+| Click or drag a shape from the palette, drag a label onto it, then drag from a dot on the shape to another shape to draw an arrow.
+| Click the label on a decision's arrow to switch it between Yes and No.
+
+.. flowchart::
+    :mode: draw
+    :answers:
+
+    BEGIN
+        INPUT number
+        IF number > 0 THEN
+            PRINT number + " is positive."
+        ELSE
+            PRINT number + " is not positive."
+        ENDIF
+    END
+
+| ``:show-code:`` shows the pseudocode, for turning pseudocode into a flowchart.
+| ``:entry: type`` has students type the text: double-click a shape, or select it and press **Edit text**.
+
+.. flowchart::
+    :mode: draw
+    :show-code:
+    :entry: type
+
+    BEGIN
+        INPUT l
+        A ← l * l
+        OUTPUT A
+    END

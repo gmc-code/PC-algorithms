@@ -20,15 +20,20 @@ Modes
             Falls back to "view" if the pseudocode has lines that cannot be run.
     view    chart + pseudocode, with line <-> shape linking only.
     blanks  the text in the shapes is hidden for students to drag (or type) in.
+    draw    students build the chart themselves from a palette of shapes, add the
+            text, join the shapes with arrows, then check it. The pseudocode is the
+            answer and stays hidden until the chart is correct.
 
 Options
-    :mode:      step | view | blanks
+    :mode:      step | view | blanks | draw
     :title:     caption shown above the chart
     :blank:     (blanks mode) which shapes to empty: all (default), or any of
                 decisions, io, process, and/or pseudocode line numbers, e.g.
                 ``:blank: decisions`` or ``:blank: 3, 5``
-    :entry:     (blanks mode) drag (default, word bank) | type
-    :answers:   (blanks mode) flag; adds a "Show answers" button
+    :entry:     (blanks and draw modes) drag (default, word bank) | type
+    :answers:   (blanks and draw modes) flag; adds a "Show answers" button
+    :show-code: (draw mode) flag; show the pseudocode beside the drawing area
+    :height:    (draw mode) height of the drawing area in pixels
     :inputs:    comma separated values pre-filled into the INPUT boxes, in order
     :layout:    auto (default) | side | stacked
     :hide-code: flag; do not show the pseudocode panel
@@ -50,7 +55,7 @@ from sphinx.highlighting import lexers
 from sphinx.util import logging
 from sphinx.util.docutils import SphinxDirective
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 logger = logging.getLogger(__name__)
 STATIC_DIR = Path(__file__).parent / "_static"
@@ -89,7 +94,7 @@ class FlowchartDirective(SphinxDirective):
     required_arguments = 0
     optional_arguments = 0
     option_spec = {
-        "mode": _choice(("step", "view", "blanks")),
+        "mode": _choice(("step", "view", "blanks", "draw")),
         "title": directives.unchanged,
         "blank": directives.unchanged,
         "entry": _choice(("drag", "type")),
@@ -97,6 +102,8 @@ class FlowchartDirective(SphinxDirective):
         "inputs": directives.unchanged,
         "layout": _choice(("auto", "side", "stacked")),
         "hide-code": directives.flag,
+        "show-code": directives.flag,
+        "height": directives.positive_int,
         "class": directives.class_option,
     }
 
@@ -123,6 +130,8 @@ class FlowchartDirective(SphinxDirective):
             "inputs": self.options.get("inputs", ""),
             "layout": self.options.get("layout", "auto"),
             "hideCode": "hide-code" in self.options,
+            "showCode": "show-code" in self.options,
+            "height": self.options.get("height", 0),
         }
         classes = ["fc-widget"] + list(self.options.get("class", []))
         html = (

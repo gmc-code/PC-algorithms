@@ -42,7 +42,7 @@ def plot_transformation(points, point_names, matrix_reflection, filename):
         plt.text(
             transformed_point[0] + 0.2,
             transformed_point[1] + 0.2,
-            f"{point_name}$^\prime$ ({transformed_point[0]}, {transformed_point[1]})",
+            rf"{point_name}$^\prime$ ({transformed_point[0]}, {transformed_point[1]})",
         )
         plt.scatter(
             point[0], point[1], color=colors[i % len(colors)], label=f"{point_name}"
@@ -51,7 +51,7 @@ def plot_transformation(points, point_names, matrix_reflection, filename):
             transformed_point[0],
             transformed_point[1],
             color=intermediate_colors[i % len(intermediate_colors)],
-            label=f"{point_name}$^\prime$",
+            label=rf"{point_name}$^\prime$",
         )     
         # Shorten the arrows
         dx = transformed_point[0] - point[0]

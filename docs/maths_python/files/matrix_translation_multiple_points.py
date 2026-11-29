@@ -32,10 +32,10 @@ def plot_translation(points, point_names, translation, filename):
     for i, (point, point_name) in enumerate(zip(points, point_names)):
         transformed_point = point + translation
         plt.scatter(point[0], point[1], color=colors[i % len(colors)], label=f'{point_name}')
-        plt.scatter(transformed_point[0], transformed_point[1], color=intermediate_colors[i % len(intermediate_colors)], label=f'{point_name}$^\prime$')
+        plt.scatter(transformed_point[0], transformed_point[1], color=intermediate_colors[i % len(intermediate_colors)], label=rf'{point_name}$^\prime$')
         plt.arrow(point[0], point[1], transformed_point[0]-point[0]-0.5, transformed_point[1]-point[1]-0.5, head_width=0.5, head_length=0.5, overhang=1)
         plt.annotate(f'{point_name}: ({point[0]}, {point[1]})', (point[0]+0.1, point[1]-0.5))
-        plt.text(transformed_point[0]+0.1, transformed_point[1]+0.2, f'{point_name}$^\prime$: ({transformed_point[0]}, {transformed_point[1]})')
+        plt.text(transformed_point[0]+0.1, transformed_point[1]+0.2, rf'{point_name}$^\prime$: ({transformed_point[0]}, {transformed_point[1]})')
 
     plt.xlim(0, 10)
     plt.ylim(0, 10)

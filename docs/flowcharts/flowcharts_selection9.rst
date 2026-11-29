@@ -7,6 +7,23 @@ Flowcharts Challenge 1
 
     #. Draw a flowchart to output either a square, a rhombus or a rectangle from user input for the variables hasAllRightAngles and hasAllSidesEqual. Assume the shape is always a square, a rhombus or a rectangle.
 
+    .. flowchart::
+        :mode: draw
+        :title: Classify rhombus, square, rectangle
+
+        BEGIN
+            INPUT hasAllRightAngles, hasAllSidesEqual
+            IF hasAllRightAngles = TRUE THEN
+                IF hasAllSidesEqual = TRUE THEN
+                    PRINT "square"
+                ELSE
+                    PRINT "rectangle"
+                ENDIF
+            ELSE
+                PRINT "rhombus"
+            ENDIF
+        END
+
     .. dropdown::
         :icon: codescan
         :color: primary

@@ -33,7 +33,7 @@ Pythagorean triples up to a given integer
 
 | A second version is below that uses list comprehension with conditionals:
 | The ``:=`` operator is called the walrus operator or the assignment expression. It allows you to assign a value to a variable and use it in the same expression.
-| In ``and (c := math.pow(m, 2) + math.pow(n, 2)) < num ``,
+| In ``and (c := math.pow(m, 2) + math.pow(n, 2)) < num``,
 | the value of ``math.pow(m, 2) + math.pow(n, 2)``
 | is assigned to the variable c and then compared with num. This way, you don't have to calculate c twice or use a separate line to assign it.
 | The walrus operator was introduced in Python 3.8 and can be used in list comprehensions, lambda functions, if statements and other places where you want to avoid repeating calculations or code.

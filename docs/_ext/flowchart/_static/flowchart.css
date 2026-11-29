@@ -156,3 +156,61 @@
   .fc-bank .fc-panel-title { display: none; }
   .fc-chip { box-shadow: none; }
 }
+
+/* draw it yourself */
+.fc-code-secret { display: none !important; }
+.fc-mode-blanks:not(.fc-solved) .fc-stepui, .fc-mode-draw:not(.fc-solved) .fc-stepui { display: none !important; }
+.fc-mode-draw .fc-stacked > .fc-left { display: block; }
+.fc-mode-draw.fc-solved .fc-stacked > .fc-left { display: grid; }
+.fc-palette { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; }
+.fc-widget .fc-pal {
+  display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 13px; padding: 4px 9px 4px 5px;
+  border: 1px solid #b6bec8; border-radius: 4px; background: #fff; color: #24292f; cursor: grab; touch-action: none; user-select: none;
+}
+.fc-widget .fc-pal:hover { background: #eef2f6; }
+.fc-widget .fc-pal:focus-visible { outline: 2px solid var(--fc-cur); outline-offset: 2px; }
+.fc-pal svg { flex: none; pointer-events: none; }
+.fc-pal span { pointer-events: none; }
+.fc-mode-draw .fc-bank { margin: 0 0 8px; }
+.fc-canvas { position: relative; overflow: auto; border: 1px solid #c9d1d9; border-radius: 4px; background: #fff; max-height: 85vh; }
+.fc-dsvg { display: block; outline: none; }
+.fc-dsvg:focus-visible { box-shadow: inset 0 0 0 2px var(--fc-cur); }
+.fc-dot { fill: #c5ccd3; }
+.fc-dshape { cursor: move; touch-action: none; }
+.fc-locked .fc-dshape { cursor: pointer; }
+.fc-dshape.fc-sel > rect, .fc-dshape.fc-sel > polygon { stroke: var(--fc-cur); stroke-width: 3; }
+.fc-handle { opacity: 0; cursor: crosshair; touch-action: none; }
+.fc-handle circle { fill: #fff; stroke: var(--fc-cur); stroke-width: 2; }
+.fc-handle circle.fc-handle-hit { fill: transparent; stroke: none; }
+.fc-dshape:hover .fc-handle, .fc-dshape.fc-sel .fc-handle, .fc-connecting .fc-handle { opacity: 1; }
+.fc-handle:hover circle:not(.fc-handle-hit) { fill: var(--fc-cur); }
+.fc-locked .fc-handle { display: none; }
+.fc-rubber { stroke: var(--fc-cur); stroke-width: 2; stroke-dasharray: 5 4; pointer-events: none; }
+.fc-edge polyline.fc-hit { stroke: transparent; stroke-width: 14; }
+.fc-darrow { cursor: pointer; }
+.fc-darrow.fc-sel polyline:not(.fc-hit) { stroke: var(--fc-cur); stroke-width: 2.6; }
+.fc-darrow.fc-sel .fc-head { fill: var(--fc-cur); }
+.fc-darrow.fc-abad polyline:not(.fc-hit) { stroke: #c92a2a; stroke-width: 2.6; stroke-dasharray: 5 3; }
+.fc-darrow.fc-abad .fc-head { fill: #c92a2a; }
+.fc-alabel rect { fill: #fff; stroke: #8c959f; stroke-width: 1; }
+.fc-alabel text { fill: #111; pointer-events: none; }
+.fc-alabel:hover rect { fill: #e7f5ff; stroke: var(--fc-cur); }
+.fc-alabel.fc-aq rect { fill: #fff3bf; stroke: var(--fc-accent); }
+.fc-edge.fc-taken .fc-alabel rect { stroke: var(--fc-cur); }
+.fc-answer .fc-canvas, .fc-answer .fc-palette, .fc-solved .fc-palette { display: none; }
+
+@media print {
+  .fc-palette { display: none !important; }
+  .fc-canvas { overflow: visible; max-height: none; }
+  .fc-handle, .fc-dot { display: none; }
+  .fc-dshape.fc-sel > rect, .fc-dshape.fc-sel > polygon { stroke-width: 1.6; }
+}
+
+/* click-by-click lines */
+.fc-rubber { fill: none; }
+.fc-via { fill: var(--fc-cur); pointer-events: none; }
+.fc-dsvg.fc-pen, .fc-dsvg.fc-pen .fc-dshape, .fc-dsvg.fc-pen .fc-darrow { cursor: crosshair; }
+.fc-dsvg.fc-pen .fc-darrow:hover polyline:not(.fc-hit) { stroke: var(--fc-cur); stroke-width: 2.6; }
+/* keep the drawing area still when the message above it changes */
+.fc-mode-draw .fc-status, .fc-mode-draw .fc-status:empty { display: block; min-height: 3.1em; }
+@media print { .fc-mode-draw .fc-status, .fc-mode-draw .fc-status:empty { display: none; } }

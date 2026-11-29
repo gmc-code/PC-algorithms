@@ -85,7 +85,7 @@ PC-algorithms
     :caption: Maths python 6
     :numbered:
 
-    maths_python/flow_charts.rst
+    maths_python/fraction_flow_charts.rst
     maths_python/fraction_sequence.rst
     maths_python/primes_as sums_of_squares.rst
     maths_python/Sieve_of_Eratosthenes.rst

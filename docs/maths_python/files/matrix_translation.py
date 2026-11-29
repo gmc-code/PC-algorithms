@@ -31,7 +31,7 @@ def plot_translation(point, translation, filename):
         transformed_point[0],
         transformed_point[1],
         color="red",
-        label="A$^\prime$ Translated Point",
+        label=r"A$^\prime$ Translated Point",
     )
     plt.arrow(
         point[0],
